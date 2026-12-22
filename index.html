@@ -648,5 +648,103 @@ setTimeout(startRound,2000);
 
 </script>
 
+
+<!-- NUCHO AVIATOR INTRO -->
+<style>
+#nucho-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at top, #163c66, #050b18 70%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 22px;
+}
+
+#nucho-intro .content {
+  max-width: 480px;
+}
+
+#nucho-intro .plane {
+  font-size: 75px;
+  animation: fly 3s ease-in-out infinite alternate;
+}
+
+@keyframes fly {
+  from { transform: translate(-30px, 10px) rotate(-8deg); }
+  to { transform: translate(30px, -15px) rotate(8deg); }
+}
+
+#nucho-intro h1 {
+  color: #ffc928;
+  font-size: 36px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px #ffb700;
+}
+
+#nucho-intro h2 {
+  font-size: 19px;
+  color: #67c8ff;
+}
+
+#nucho-intro p {
+  line-height: 1.7;
+  color: #dce8f5;
+}
+
+#nucho-intro button {
+  background: linear-gradient(90deg, #ffb700, #ffdc55);
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #111;
+  cursor: pointer;
+  box-shadow: 0 0 20px #ffb700;
+}
+
+#nucho-intro .notice {
+  font-size: 11px;
+  color: #9caec4;
+  margin-top: 25px;
+}
+</style>
+
+<div id="nucho-intro">
+  <div class="content">
+    <div class="plane">✈️</div>
+
+    <h1>NUCHO AVIATOR</h1>
+    <h2>DREAM BIG. FLY HIGH.</h2>
+
+    <p>
+      Every flight begins with a dream.
+      Every journey brings a new challenge.
+    </p>
+
+    <p>
+      Take control of the skies, watch your
+      multiplier rise and decide when to
+      cash out before the flight ends.
+    </p>
+
+    <h2>ARE YOU READY, PILOT?</h2>
+
+    <button onclick="document.getElementById('nucho-intro').style.display='none'">
+      ✈ START FLIGHT
+    </button>
+
+    <div class="notice">
+      DEMO GAME • VIRTUAL CREDITS ONLY
+      <br>NUCHO AVIATOR © 2026
+    </div>
+  </div>
+</div>
 </body>
 </html>
